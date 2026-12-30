@@ -3,6 +3,7 @@ Collection of videos of Raids on Cybercriminals
 
 | Year | Cybercriminal(s) | Police | URL |
 |---|---|---|---|
+| December 2026 | DGT hack Threat Actor Threat Actor | Spanish Guardia Civil | [x.com](https://x.com/DarkWebInformer/status/2138345303380046154) |
 | Febuary 2025 | Natohub Threat Actor | Spanish Policia Nacional | [x.com](https://x.com/vxdb/status/1887273518749954198) |
 | December 2024 | Financial fraud and phishing | Netherlands Politie | [youtube.com](https://www.youtube.com/watch?v=jaOQFSk33Qc) |
 | October 2024 | UAPS payment system and Cryptex cryptocurrency exchange | Russian FSB | [youtube.com](https://www.youtube.com/watch?v=MJmt8q7_RL4) |
